@@ -59,4 +59,4 @@ The Regions Unexplored Patch will use the Default Mappings and Regions Unexplore
 ## Other
 Mods are only allowed to add support for their own modid. If Biomes O' Plenty tried to provide a file for Regions Unexplored, Shader Patcher will reject that file because the modid doesn't match.
 
-If a Shaderpack already added support for a mod, then the patch for that mod will be skipped.
+If a Shaderpack already added support for a mod, then the patch for that mod will be skipped during patching stage.
