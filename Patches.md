@@ -1,0 +1,1 @@
+**Patches contain the actual modded blocks/items/entities that Shader Patcher should patch into the shaderpacks.**
