@@ -4,6 +4,7 @@
 You can use these locations to add patches:
 - ~/config/shaderpatcher/... (for modpack developers)
 - ~/assets/modid/shaderpatcher/... (for mod developers)
+
 In both cases the "shaderpatcher" folder needs to contain the sub-folders "mappings", "patches" and "transforms" (for the config path these are automatically generated)
 
 ## Filenames
@@ -32,11 +33,13 @@ Bundled Files:
 - Default Block Mappings
 - Default Block Transforms
 - Regions Unexplored Block Patch
+
 Mod Files (Assume Biomes O' Plenty and Regions Unexplored added support):
 - Biomes O' Plenty Block Mappings
 - Biomes O' Plenty Block Patch
 - Regions Unexplored Block Transforms
 - Regions Unexplored Block Patch
+
 Modpack Files:
 - Default Block Mappings
 - Biomes O' Plenty Block Mappings
