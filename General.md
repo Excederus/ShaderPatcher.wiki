@@ -1,4 +1,4 @@
-# Across all patches/mappings/transforms some general rules apply.
+**Across all patches/mappings/transforms some general rules apply**
 
 ## Folder/File locations
 You can use these locations to add patches:
