@@ -12,5 +12,6 @@ waving:
     tall: sunflower
 ```
 
+# Behavior
 The example patch provides "sandy_grass" in the grass concept. Since no variant was provided it uses the default variant.
 Shader Patcher will then search the property file for every occurence of exactly "grass" and put "examplemod:sandy_grass" into that TYPE.ID field.
