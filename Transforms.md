@@ -1,4 +1,4 @@
-**Transforms contain transformations for specific concepts/variants that will be applied before patching do both Mappings and Patches**
+**Transforms contain transformations for specific concepts/variants that will be applied before patching to both Mappings and Patches**
 
 ```yaml
 waving:
