@@ -49,7 +49,7 @@ If Shader Patcher cannot find mappings and/or transforms for that mod it will fa
 - mapping: block.mod-a.yaml
 - transform: block._default.yaml
 
-When Shader Patcher starts patching these are the file combinations it will use:
+When Shader Patcher starts patching, these are the file combinations it will use:
 - `EXTERNAL` patch: block.mod-a.yaml | `EXTERNAL` mapping: block.mod-a.yaml | `EXTERNAL` transform: block._default.yaml
 - `INTERNAL` patch: block.mod-b.yaml | `INTERNAL` mapping: block.mod-b.yaml | `INTERNAL` transform: block.mod-b.yaml
 - `BUNDLED` patch: block.mod-c.yaml | `BUNDLED` mapping: block._default.yaml | `EXTERNAL` transform: block._default.yaml
