@@ -42,14 +42,14 @@ Additionally the `MODID` in the filename is also automatically prepended onto an
 
 
 # The MappingKey
-The MappingKey is what Shader Patcher uses to identify values and targets across the files.
+The `MappingKey` is what Shader Patcher uses to identify values and targets across the files.
 
-The MappingKey consists of 3 parts:
+The `MappingKey` consists of 3 parts:
 - `CATEGORY` (required)
 - `CONCEPT` (required)
 - `VARIANT` (optional)
 
-The actual MappingKey can be whatever you want, as long as it matches across the Patch, Mapping and Transform files of the matching `TYPE`.
+The actual `MappingKey` can be whatever you want, as long as it matches across the Patch, Mapping and Transform files of the matching `TYPE`.
 
 ## Example
 ExampleMod adds the block `example_grass` as a short grass variant to the game - to properly use Shader Patcher to add this block to any shader you need at least a Patch file and a Mapping file.
