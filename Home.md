@@ -1,5 +1,7 @@
 If the specific wiki pages do not provide enough context you can take a look at the bundled files.
 
-- Patch: https://github.com/Excederus/ShaderPatcher/blob/master/src/main/resources/assets/shaderpatcher/shaderpatcher/patches/block.regions_unexplored.yaml
-- Mapping: https://github.com/Excederus/ShaderPatcher/blob/master/src/main/resources/assets/shaderpatcher/shaderpatcher/mappings/block._default.yaml
-- Transform: https://github.com/Excederus/ShaderPatcher/blob/master/src/main/resources/assets/shaderpatcher/shaderpatcher/transforms/block._default.yaml
+- Patches: https://github.com/Excederus/ShaderPatcher/tree/master/common/src/main/resources/assets/shaderpatcher/shaderpatcher/patches
+- Mappings: https://github.com/Excederus/ShaderPatcher/tree/master/common/src/main/resources/assets/shaderpatcher/shaderpatcher/mappings
+- Transforms: https://github.com/Excederus/ShaderPatcher/tree/master/common/src/main/resources/assets/shaderpatcher/shaderpatcher/transforms
+
+The default transforms for item and entity are just placeholders and should not be used.
