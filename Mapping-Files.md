@@ -14,3 +14,31 @@ ExampleMod wants to add support for these blocks:
 - `example_leaves`
 - `example_blue_candle`
 
+ExampleMod **can** create the file `block.examplemod.yaml` in `~/assets/examplemod/shaderpatcher/mappings/` with this content:
+```yaml
+waving:
+  grass:
+    short:
+      - grass
+    tall:
+      - tall_grass
+  flower:
+    small:
+      - dandelion
+  leaves:
+    - oak_leaves
+translucent:
+  glass:
+    regular:
+      - glass
+emissive:
+  candle:
+    blue:
+      - blue_candle
+```
+
+ExampleMod could also use the default mappings that come with Shader Patcher.
+
+To explain this example a bit further:
+- A patch value with the `MappingKey` `waving>grass>short` would be inserted into the same property file ID that `minecraft:grass` is in
+- A patch value with the `MappingKey` `emissive>candle>blue` would be inserted into the same property file ID that `minecraft:blue_candle` is in
