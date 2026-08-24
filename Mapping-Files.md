@@ -20,23 +20,17 @@ ExampleMod **can** create the file `block.examplemod.yaml` in `~/assets/examplem
 ```yaml
 waving:
   grass:
-    short:
-      - grass
-    tall:
-      - tall_grass
+    short: grass
+    tall: tall_grass
   flower:
-    small:
-      - dandelion
-  leaves:
-    - oak_leaves
+    small: dandelion
+  leaves: oak_leaves
 translucent:
   glass:
-    regular:
-      - glass
+    regular: glass
 emissive:
   candle:
-    blue:
-      - blue_candle
+    blue: blue_candle
 ```
 
 ExampleMod could also use the default mappings that come with Shader Patcher.
