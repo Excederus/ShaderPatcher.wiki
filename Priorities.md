@@ -37,11 +37,13 @@ If Shader Patcher cannot find mappings and/or transforms for that mod it will fa
 - patch: block.mod-c.yaml
 - mapping: block._default.yaml
 - transform: block._default.yaml
+
 `INTERNAL` files:
 - patch: block.mod-b.yaml
 - patch: block.mod-d.yaml
 - mapping: block.mod-b.yaml
 - transform: block.mod-b.yaml
+
 `EXTERNAL` files:
 - patch: block.mod-a.yaml
 - mapping: block.mod-a.yaml
