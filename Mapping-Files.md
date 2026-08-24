@@ -3,6 +3,8 @@ Mapping files tell Shader Patcher at which vanilla block, item or entity the pat
 
 To achieve this the `MappingKey` across these files has to match, otherwise Shader Patcher does not know where to put the patch values.
 
+For mapping files **only one** value per `MappingKey` is allowed.
+
 # Example
 ExampleMod wants to add support for these blocks:
 - `example_grass`
