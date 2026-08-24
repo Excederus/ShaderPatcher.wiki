@@ -29,3 +29,26 @@ These are files that originate from Shader Patcher
 Whenever Shader Patcher wants to apply a patch it will prioritize using mapping and transform files targeting the same mod.
 
 If Shader Patcher cannot find mappings and/or transforms for that mod it will fall back to using the default mappings and transforms.
+
+# Example
+`BUNDLED` files:
+- patch: block.mod-a.yaml
+- patch: block.mod-b.yaml
+- patch: block.mod-c.yaml
+- mapping: block._default.yaml
+- transform: block._default.yaml
+`INTERNAL` files:
+- patch: block.mod-b.yaml
+- patch: block.mod-d.yaml
+- mapping: block.mod-b.yaml
+- transform: block.mod-b.yaml
+`EXTERNAL` files:
+- patch: block.mod-a.yaml
+- mapping: block.mod-a.yaml
+- transform: block._default.yaml
+
+When Shader Patcher starts patching these are the file combinations it will use:
+- `EXTERNAL` patch: block.mod-a.yaml | `EXTERNAL` mapping: block.mod-a.yaml | `EXTERNAL` transform: block._default.yaml
+- `INTERNAL` patch: block.mod-b.yaml | `INTERNAL` mapping: block.mod-b.yaml | `INTERNAL` transform: block.mod-b.yaml
+- `BUNDLED` patch: block.mod-c.yaml | `BUNDLED` mapping: block._default.yaml | `EXTERNAL` transform: block._default.yaml
+- `INTERNAL` patch: block.mod-d.yaml | `BUNDLED` mapping: block._default.yaml | `EXTERNAL` transform: block._default.yaml
