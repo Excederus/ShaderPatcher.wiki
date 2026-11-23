@@ -16,7 +16,7 @@ Additionally `EXTERNAL` files are allowed to override `_default` mappings and tr
 ## `INTERNAL`
 These are files that originate from other mods - files provided by mod developers.
 
-`INTERNAL` files with override `BUNDLED` files, but will be overriden by `EXTERNAL` files - again if they have the same target
+`INTERNAL` files will override `BUNDLED` files, but will be overriden by `EXTERNAL` files - again if they have the same target
 
 `INTERNAL` files are **not** allowed to override `_default` mappings and transforms - attempts will be rejected during load.
 
