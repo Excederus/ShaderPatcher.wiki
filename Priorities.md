@@ -9,7 +9,7 @@ This is the priority:
 ## `EXTERNAL`
 These are files that originate from the config folder - files provided by modpack developers.
 
-`EXTERNAL` files with override `INTERNAL` and `BUNDLED` files with the same target.
+`EXTERNAL` files will override `INTERNAL` and `BUNDLED` files with the same target.
 
 Additionally `EXTERNAL` files are allowed to override `_default` mappings and transforms.
 
